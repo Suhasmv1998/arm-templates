@@ -1,0 +1,3 @@
+hello from azure bicep
+this is my third project
+testing managed identity
